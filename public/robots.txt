@@ -10,4 +10,4 @@ Disallow: /_next/
 Disallow: /static/
 
 # Sitemap location
-Sitemap: https://yourdomain.com/sitemap.xml
+Sitemap: https://m3unformesslz.com.br/sitemap.xml
